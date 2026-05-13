@@ -1,0 +1,7 @@
+{
+  "_comment": "Merge this into ~/.claude/settings.json — only the `statusLine` field is needed by this project. The installer does this automatically with jq + a backup.",
+  "statusLine": {
+    "type": "command",
+    "command": "~/.local/share/polybar-claude-code/scripts/claude-usage-tap.sh"
+  }
+}
